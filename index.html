@@ -1,54 +1,41 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Biblioteca das Runas - biblioteca digital de livros, mangás e manhwas originais.">
-<title>Biblioteca das Runas</title>
+<title>Inicio — Biblioteca das Runas</title>
 <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
-<header>
+<header class="topo">
 <h1>Biblioteca das Runas</h1>
-<p>Livros, mangás e manhwas em uma biblioteca digital própria.</p>
+<p>Livros originais em português brasileiro, publicados a partir de manuscritos integrais.</p>
 </header>
-<nav>
+<nav aria-label="Navegação principal">
 <a href="index.html">Início</a>
 <a href="generos.html">Gêneros</a>
 <a href="catalogo.html">Catálogo</a>
 <a href="sobre.html">Sobre</a>
 </nav>
 <main>
-<div class="intro">
-<strong>Bem-vindo à Biblioteca das Runas.</strong><br>
-Esta primeira entrega estabelece a estrutura do acervo. Obras completas só serão divulgadas após produção e revisão.
-</div>
-<h2>Destaques de demonstração</h2>
-<div class="cards">
-<a class="card" href="livros/livro-0001/index.html">
-<h3>O Último Arquivo das Runas</h3>
-<p>Exemplo de estrutura de livro no projeto. A obra literária ainda não foi escrita ou publicada.</p>
-<span class="tag">Livro</span><span class="tag">Fantasia épica</span><span class="tag">Planejada</span>
-</a>
-<a class="card" href="mangas/manga-0001/index.html">
-<h3>Exemplo de Mangá</h3>
-<p>Modelo técnico para futuros capítulos ilustrados. Não contém páginas disponíveis.</p>
-<span class="tag">Mangá</span><span class="tag">Demonstração técnica</span>
-</a>
-<a class="card" href="manhwas/manhwa-0001/index.html">
-<h3>Exemplo de Manhwa</h3>
-<p>Modelo técnico para leitura vertical futura. Não contém páginas disponíveis.</p>
-<span class="tag">Manhwa</span><span class="tag">Demonstração técnica</span>
-</a>
-</div>
-<h2>Explorar</h2>
-<div class="cards">
-<a class="card" href="generos.html"><h3>20 gêneros principais</h3><p>Organização do acervo por gênero e metas editoriais.</p></a>
-<a class="card" href="catalogo.html"><h3>Catálogo</h3><p>Obras cadastradas e situação real de publicação.</p></a>
-<a class="card" href="teste-cat.html"><h3>Teste CAT B40</h3><p>Página de verificações para o aparelho e navegador utilizados.</p></a>
-</div>
-<div class="aviso">Conteúdo desta entrega: nenhuma obra longa ou capítulo de mangá foi produzido artificialmente. Todos os exemplos são claramente identificados como demonstração.</div>
+<section>
+<h2>O acervo em texto</h2>
+<p>A Biblioteca das Runas reúne ficção original em livro. Nenhuma ideia planejada é apresentada como leitura disponível.</p>
+<p><a class="acao" href="generos.html">Explorar gêneros</a> <a href="catalogo.html">Todos os livros disponíveis para leitura</a></p>
+</section>
+<section>
+<h2>Atualizados recentemente</h2>
+<article><h3><a href="livros/LIV-000001/index.html">O Último Arquivo das Runas</a></h3><p>Capítulo 1 publicado. Em produção.</p></article>
+</section>
+<section>
+<h2>Em produção — já é possível ler</h2>
+<article><h3><a href="livros/LIV-000001/index.html">O Último Arquivo das Runas</a></h3><p>Fantasia épica — 1 capítulo publicado.</p></article>
+</section>
+<section class="planejado">
+<h2>Projetos planejados</h2>
+<p>500 ideias estão registradas nesta área. Elas não possuem capítulos e não podem ser lidas.</p>
+<p><a href="catalogo.html#planejadas">Ver projetos planejados</a></p>
+</section>
 </main>
-<footer>Biblioteca das Runas · GitHub Pages · Interface sem JavaScript obrigatório</footer>
-</body>
-</html>
+<footer><p>Acervo público, estático e baseado em conteúdo real publicado.</p></footer>
+</body></html>

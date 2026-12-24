@@ -1,36 +1,21 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Teste CAT B40 - Biblioteca das Runas</title>
+<title>Teste CAT — Biblioteca das Runas</title>
 <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
-<header><h1>Teste CAT B40</h1><p>Página manual de compatibilidade</p></header>
-<nav><a href="index.html">Início</a><a href="catalogo.html">Catálogo</a></nav>
-<main>
-<div class="aviso"><strong>Não declarar compatibilidade ainda.</strong> Este teste só fica válido após execução no aparelho efetivamente utilizado.</div>
-<h2>Registro do aparelho</h2>
-<table class="test-table">
-<tr><th>Item</th><th>Resultado registrado</th></tr>
-<tr><td>Modelo efetivo</td><td>Não testado</td></tr>
-<tr><td>Navegador e versão</td><td>Não testado</td></tr>
-<tr><td>Data do teste</td><td>Não testado</td></tr>
-</table>
-<h2>Caracteres portugueses</h2>
-<p>á Á, é É, í Í, ó Ó, ú Ú, ã Ã, õ Õ, ç Ç, à À, ê Ê, ô Ô.</p>
-<h2>Título longo</h2>
-<h3>Um título extremamente longo para verificar quebra de linha em um navegador pequeno sem rolagem horizontal indesejada</h3>
-<h2>Parágrafo longo</h2>
-<p>Este parágrafo extenso testa a legibilidade em uma tela pequena. Os caminhos, títulos e personagens devem continuar separados sem exigir zoom. O texto precisa permanecer confortável, com links grandes o suficiente e retorno claro ao índice. Uma leitura longa não pode depender de JavaScript, fontes externas ou recursos não disponíveis no aparelho.</p>
-<h2>Links e navegação</h2>
-<p><a href="livros/livro-0001/index.html">Abrir obra de exemplo</a> · <a href="livros/livro-0001/capitulos/capitulo-001.html">Abrir capítulo de exemplo</a> · <a href="mangas/manga-0001/capitulos/capitulo-001.html">Abrir mangá de exemplo</a></p>
-<h2>Imagem JPEG</h2>
-<p>Se o arquivo estiver disponível: <img class="pagina-imagem" src="imagens/demonstracao/pagina.jpg" alt="Imagem JPEG de demonstração para teste no CAT B40"></p>
-<h2>Sem CSS</h2>
-<p>O documento continua utilizável se a folha de estilos não carregar: título, texto, links e estrutura permanecem legíveis.</p>
+<header class="topo"><h1>Teste de leitura no aparelho</h1></header>
+<nav aria-label="Navegação principal">
+<a href="index.html">Início</a><a href="generos.html">Gêneros</a><a href="livros/LIV-000001/capitulos/001.html">Abrir capítulo</a>
+</nav>
+<main class="capitulo">
+<h2>Acentuação, caracteres e tamanho de fonte</h2>
+<p>Árvore, ação, conexão, história, lágrima, português, catedral, caçador, investigação — ã, ç, õ, ê, í, ú, “aspas”, parênteses (teste) e símbolos: @ # € ✓.</p>
+<p>Este parágrafo longo verifica rolagem e largura de texto. O leitor deve manter uma coluna, separar os parágrafos e permitir acesso por links tradicionais sem depender de JavaScript ou imagens.</p>
+<p><a href="livros/LIV-000001/index.html">Retornar ao índice do livro</a></p>
 </main>
-<footer>Finalize o registro em documentacao/guia-cat-b40.md.</footer>
 </body>
 </html>

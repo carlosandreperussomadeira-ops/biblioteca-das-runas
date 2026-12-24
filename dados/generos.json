@@ -1,22 +1,142 @@
 [
-{"id":"isekai","nome":"Isekai","meta":500,"arquivo":"generos/isekai.html"},
-{"id":"fantasia-epica","nome":"Fantasia épica","meta":500,"arquivo":"generos/fantasia-epica.html"},
-{"id":"fantasia-urbana","nome":"Fantasia urbana","meta":500,"arquivo":"generos/fantasia-urbana.html"},
-{"id":"cultivo-artes-marciais","nome":"Cultivo e artes marciais","meta":500,"arquivo":"generos/cultivo-artes-marciais.html"},
-{"id":"rpg-sistema","nome":"RPG e sistema","meta":500,"arquivo":"generos/rpg-sistema.html"},
-{"id":"aventura","nome":"Aventura","meta":500,"arquivo":"generos/aventura.html"},
-{"id":"acao","nome":"Ação","meta":500,"arquivo":"generos/acao.html"},
-{"id":"artes-marciais","nome":"Artes marciais","meta":500,"arquivo":"generos/artes-marciais.html"},
-{"id":"misterio-investigacao","nome":"Mistério e investigação","meta":500,"arquivo":"generos/misterio-investigacao.html"},
-{"id":"suspense","nome":"Suspense","meta":500,"arquivo":"generos/suspense.html"},
-{"id":"terror","nome":"Terror","meta":500,"arquivo":"generos/terror.html"},
-{"id":"ficcao-cientifica","nome":"Ficção científica","meta":500,"arquivo":"generos/ficcao-cientifica.html"},
-{"id":"pos-apocalipse","nome":"Pós-apocalipse","meta":500,"arquivo":"generos/pos-apocalipse.html"},
-{"id":"sobrevivencia","nome":"Sobrevivência","meta":500,"arquivo":"generos/sobrevivencia.html"},
-{"id":"romance","nome":"Romance","meta":500,"arquivo":"generos/romance.html"},
-{"id":"drama","nome":"Drama","meta":500,"arquivo":"generos/drama.html"},
-{"id":"comedia","nome":"Comédia","meta":500,"arquivo":"generos/comedia.html"},
-{"id":"vida-cotidiana","nome":"Vida cotidiana","meta":500,"arquivo":"generos/vida-cotidiana.html"},
-{"id":"mitologia-lendas","nome":"Mitologia e lendas","meta":500,"arquivo":"generos/mitologia-lendas.html"},
-{"id":"regressao-viagem-tempo","nome":"Regressão e viagem no tempo","meta":500,"arquivo":"generos/regressao-viagem-tempo.html"}
+  {
+    "nome": "Isekai",
+    "slug": "isekai",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "Fantasia épica",
+    "slug": "fantasia-epica",
+    "total_unico": 43,
+    "dominante": 26,
+    "secundario": 17
+  },
+  {
+    "nome": "Fantasia urbana",
+    "slug": "fantasia-urbana",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "Cultivo e artes marciais",
+    "slug": "cultivo-artes-marciais",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "RPG e sistema",
+    "slug": "rpg-sistema",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "Aventura",
+    "slug": "aventura",
+    "total_unico": 187,
+    "dominante": 25,
+    "secundario": 162
+  },
+  {
+    "nome": "Ação",
+    "slug": "acao",
+    "total_unico": 43,
+    "dominante": 25,
+    "secundario": 18
+  },
+  {
+    "nome": "Artes marciais",
+    "slug": "artes-marciais",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "Mistério e investigação",
+    "slug": "misterio-investigacao",
+    "total_unico": 195,
+    "dominante": 25,
+    "secundario": 170
+  },
+  {
+    "nome": "Suspense",
+    "slug": "suspense",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "Terror",
+    "slug": "terror",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "Ficção científica",
+    "slug": "ficcao-cientifica",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "Pós-apocalipse",
+    "slug": "pos-apocalipse",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "Sobrevivência",
+    "slug": "sobrevivencia",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "Romance",
+    "slug": "romance",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "Drama",
+    "slug": "drama",
+    "total_unico": 204,
+    "dominante": 25,
+    "secundario": 179
+  },
+  {
+    "nome": "Comedia",
+    "slug": "comedia",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "Vida cotidiana",
+    "slug": "vida-cotidiana",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "Mitologia e lendas",
+    "slug": "mitologia-lendas",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  },
+  {
+    "nome": "Regressão e viagem no tempo",
+    "slug": "regressao-viagem-tempo",
+    "total_unico": 42,
+    "dominante": 25,
+    "secundario": 17
+  }
 ]

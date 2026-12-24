@@ -1,16 +1,10 @@
 {
-"total_generos":20,
-"meta_por_genero":500,
-"obras_cadastradas":3,
-"obras_planejadas":3,
-"obras_em_producao":0,
-"obras_em_revisao":0,
-"obras_completas":0,
-"obras_publicadas":0,
-"livros_completos":0,
-"mangas_completos":0,
-"manhwas_completos":0,
-"capitulos_publicados":0,
-"paginas_ilustradas":0,
-"demonstracoes_tecnicas":3
+  "obras_registradas": 501,
+  "obras_com_leitura": 1,
+  "obras_planejadas": 500,
+  "obras_em_producao": 1,
+  "obras_em_revisao": 0,
+  "obras_completas": 0,
+  "obras_publicadas": 0,
+  "capitulos_publicados": 1
 }

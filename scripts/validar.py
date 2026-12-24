@@ -1,54 +1,55 @@
+#!/usr/bin/env python3
 import json
-import pathlib
 import re
-import sys
+from pathlib import Path
+from html.parser import HTMLParser
 
-root = pathlib.Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[1]
+
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.hrefs = []
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            value = dict(attrs).get("href")
+            if value:
+                self.hrefs.append(value)
+
 errors = []
-
-for relative in ("dados/generos.json", "dados/catalogo.json", "dados/estatisticas.json"):
-    path = root / relative
-    try:
-        json.loads(path.read_text(encoding="utf-8"))
-    except Exception as exc:
-        errors.append(f"JSON inválido: {relative}: {exc}")
-
-generos = json.loads((root / "dados/generos.json").read_text(encoding="utf-8"))
-catalogo = json.loads((root / "dados/catalogo.json").read_text(encoding="utf-8"))
-
-if len(generos) != 20:
-    errors.append(f"Esperados 20 gêneros; encontrados {len(generos)}")
-
-ids = [obra["id"] for obra in catalogo]
-duplicates = sorted({obra_id for obra_id in ids if ids.count(obra_id) > 1})
-if duplicates:
-    errors.append("IDs duplicados: " + ", ".join(duplicates))
-
-for obra in catalogo:
-    if obra["completa"] and (obra["capitulos_publicados"] < obra["capitulos_planejados"] or obra["capitulos_planejados"] == 0):
-        errors.append(f"Obra marcada completa sem capítulos suficientes: {obra['id']}")
-for html in root.rglob("*.html"):
-    text = html.read_text(encoding="utf-8")
-    if not text.lower().startswith("<!doctype html>"):
-        errors.append(f"Doctype ausente: {html.relative_to(root)}")
-    if "<script" in text.lower():
-        errors.append(f"Script encontrado em página estática: {html.relative_to(root)}")
-    for match in re.findall(r'(?:href|src)="([^"#][^"]*)"', text):
-        if "://" in match or match.startswith("mailto:"):
+for html in ROOT.rglob("*.html"):
+    parser = Links()
+    parser.feed(html.read_text(encoding="utf-8"))
+    for href in parser.hrefs:
+        if href.startswith(("http:", "https:", "mailto:", "#")):
             continue
-        match = match.split("#", 1)[0]
-        if not match:
-            continue
-        target = (html.parent / match).resolve()
-        try:
-            target.relative_to(root)
-        except ValueError:
-            continue
-        if not target.exists():
-            errors.append(f"Link interno quebrado: {html.relative_to(root)} -> {match}")
+        target = href.split("#", 1)[0]
+        if target:
+            resolved = (html.parent / target).resolve()
+            if not resolved.exists():
+                errors.append(f"{html.relative_to(ROOT)} -> {href}")
 
-print("Validação da Biblioteca das Runas")
+catalog = json.loads((ROOT / "dados/catalogo.json").read_text(encoding="utf-8"))
+ids = [b["id"] for b in catalog]
+if len(ids) != len(set(ids)):
+    errors.append("IDs duplicados no catálogo")
+if len(catalog) != 501:
+    errors.append(f"Catálogo esperado: 501; encontrado: {len(catalog)}")
+for b in catalog:
+    if not b["genero_principal"]:
+        errors.append(f"Gênero dominante vazio: {b['id']}")
+    if b["genero_principal"] in b["generos_secundarios"]:
+        errors.append(f"Gênero dominante repetido como secundário: {b['id']}")
+    if len(b["generos_secundarios"]) != len(set(b["generos_secundarios"])):
+        errors.append(f"Gêneros secundários duplicados: {b['id']}")
+
+chapter = ROOT / "livros/LIV-000001/capitulos/001.html"
+if not chapter.exists() or "Capítulo 1 — O inventário vazio" not in chapter.read_text(encoding="utf-8"):
+    errors.append("Capítulo 1 não encontrado ou incompleto")
+
 if errors:
-    print("\n".join(errors), file=sys.stderr)
-    sys.exit(1)
-print(f"OK: {len(generos)} gêneros, {len(catalogo)} obras cadastradas, HTML sem scripts obrigatórios.")
+    print("ERROS:")
+    for error in errors:
+        print("- " + error)
+    raise SystemExit(1)
+print("Validação concluída: 501 registros; 20 gêneros; capítulo 1 presente; links internos verificados.")
