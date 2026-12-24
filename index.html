@@ -3,210 +3,89 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Biblioteca das Runas: catálogo leve de mangás, quadrinhos e livros em português.">
+<meta name="description" content="Biblioteca das Runas: acervo próprio de quadrinhos e livros para leitura dentro deste site.">
 <title>Biblioteca das Runas</title>
-<style type="text/css">
-body {
-  margin: 0;
-  padding: 8px;
-  background-color: #080d20;
-  color: #eee8ff;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
-  line-height: 1.45;
-}
-.pagina {
-  width: 100%;
-  max-width: 680px;
-  margin: 0 auto;
-}
-.topo {
-  padding: 12px 8px;
-  border: 1px solid #8b6ab8;
-  background-color: #11152d;
-  text-align: center;
-}
-h1 {
-  margin: 7px 0;
-  color: #f1d18a;
-  font-size: 23px;
-}
-h2 {
-  margin: 17px 0 7px 0;
-  padding: 7px;
-  color: #e7c27c;
-  font-size: 19px;
-  border: 1px solid #59466f;
-  background-color: #11152d;
-}
-h3 {
-  margin: 2px 0 6px 0;
-  color: #f1d18a;
-  font-size: 17px;
-}
-p { margin: 8px 0; }
-.subtitulo {
-  color: #c7b8e8;
-  font-size: 14px;
-}
-.cartao {
-  margin: 10px 0;
-  padding: 10px;
-  border: 1px solid #393454;
-  background-color: #10152a;
-}
-.menu { margin: 10px 0; }
-.menu a {
-  display: block;
-  margin: 6px 0;
-  padding: 8px;
-  border: 1px solid #6d5688;
-  background-color: #15172f;
-  color: #f5d58e;
-  text-align: center;
-  text-decoration: underline;
-}
-a {
-  color: #f5d58e;
-  text-decoration: underline;
-  overflow-wrap: break-word;
-}
-a:visited { color: #c8a9ee; }
-.idioma { color: #b9e2c4; font-size: 13px; }
-.aviso { color: #c8c1d6; font-size: 13px; }
-.estado { color: #b9e2c4; font-weight: bold; }
-.linha { border-top: 1px solid #51466a; margin: 12px 0; }
-.rodape {
-  margin-top: 18px;
-  padding: 10px 0;
-  border-top: 1px solid #51466a;
-  color: #aaa2bd;
-  font-size: 12px;
-  text-align: center;
-}
+<style>
+*{box-sizing:border-box}
+html{background:#080d1d}
+body{margin:0;background:#080d1d;color:#eeeaf7;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.45}
+header{padding:22px 14px 18px;text-align:center;background:#101832;border-bottom:1px solid #725b9b}
+header h1{margin:0;color:#f2d69a;font-size:25px;line-height:1.2}
+header p{margin:8px 0 0;color:#c5bddb;font-size:14px}
+nav{padding:10px 8px;text-align:center;background:#141d39;border-bottom:1px solid #40345f}
+nav a{display:inline-block;margin:3px;padding:7px 10px;color:#f4dca8;text-decoration:none;border:1px solid #61517d}
+main{width:94%;max-width:680px;margin:15px auto 30px}
+.intro{padding:14px;border:1px solid #574772;background:#111a32;margin-bottom:16px}
+.intro strong{color:#f2d69a}
+h2{font-size:20px;color:#e6cb95;margin:22px 0 10px;border-bottom:1px solid #51436c;padding-bottom:7px}
+.card{display:block;margin:10px 0;padding:13px;border:1px solid #53456f;background:#10182c;color:#eeeaf7;text-decoration:none}
+a.card:focus,a.card:hover{border-color:#e6c783;background:#17213b}
+.card h3{font-size:18px;margin:0 0 6px;color:#f0d59e}
+.card p{margin:5px 0;color:#d1cadd;font-size:14px}
+.tag{display:inline-block;margin:5px 4px 0 0;padding:2px 7px;border:1px solid #6b5b88;color:#ded3ee;font-size:12px}
+.small{font-size:12px;color:#bcb4cb}
+.note{margin-top:18px;padding:12px;border-left:3px solid #d6b36d;background:#11172a;color:#d2cadd;font-size:13px}
+footer{text-align:center;padding:16px;color:#aaa1ba;font-size:12px;border-top:1px solid #40345f}
+a{color:#f0d59e}
 </style>
 </head>
 <body>
-<div class="pagina">
-
-  <div class="topo">
-    <p class="subtitulo">✧ UM PORTAL ENTRE HISTÓRIAS ✧</p>
-    <h1>Biblioteca das Runas</h1>
-    <p class="subtitulo">Mangás • Manhwas • Webtoons • Quadrinhos • Livros</p>
-  </div>
-
-  <div class="cartao">
-    <p>Bem-vindo à Biblioteca das Runas.</p>
-    <p>Um catálogo simples para encontrar histórias e livros em português brasileiro.</p>
-    <p class="aviso">Este site organiza links. A leitura acontece nos serviços oficiais de cada obra.</p>
-  </div>
-
-  <h2>✧ Escolha uma biblioteca</h2>
-  <div class="menu">
-    <a href="#mangas">MANGÁS E QUADRINHOS</a>
-    <a href="#livros">LIVROS</a>
-    <a href="#generos">GÊNEROS</a>
-    <a href="#fontes">TODAS AS FONTES</a>
-  </div>
-
-  <h2 id="mangas">✧ Mangás, manhwas e quadrinhos</h2>
-
-  <div class="cartao">
-    <h3>MANGA MILLION</h3>
-    <p class="estado">Gratuito • Sem cadastro • Tem títulos em português</p>
-    <p>Plataforma oficial da Shueisha. A Editora JBC informou mais de 60 títulos em português brasileiro. Entre os exemplos divulgados estão:</p>
-    <p>My Hero Academia • Death Note • Hunter x Hunter • Yu Yu Hakusho • NANA • Haikyu!! • Bakuman • Blue Exorcist • Blue Box.</p>
-    <p class="aviso">A disponibilidade de cada título pode mudar. Serviço anunciado por tempo limitado, com previsão de encerramento em dezembro de 2027.</p>
-    <p><a href="https://mangamillion.shueisha.co.jp/">ABRIR MANGA MILLION</a></p>
-  </div>
-
-  <div class="cartao">
-    <h3>MANGA Plus</h3>
-    <p>Serviço oficial da Shueisha. Alguns títulos têm capítulos em português; o idioma e a quantidade de capítulos gratuitos variam por obra e região.</p>
-    <p class="aviso">Prioridade de teste baixa no CAT: a versão atual do site informa que depende de JavaScript.</p>
-    <p><a href="https://mangaplus.shueisha.co.jp/">ABRIR MANGA PLUS</a></p>
-  </div>
-
-  <div class="cartao">
-    <h3>Fliptru</h3>
-    <p>Plataforma brasileira de quadrinhos independentes, webcomics e histórias criadas por artistas brasileiros.</p>
-    <p class="aviso">Há obras gratuitas e conteúdos que podem usar moedas da plataforma. Confira a condição de cada quadrinho.</p>
-    <p><a href="https://fliptru.com.br/comics/all">VER CATÁLOGO DE QUADRINHOS</a></p>
-  </div>
-
-  <div class="cartao">
-    <h3>WEBTOON</h3>
-    <p>Catálogo de webtoons. É necessário confirmar o idioma português em cada obra. A interface pode ser pesada para navegadores antigos.</p>
-    <p><a href="https://www.webtoons.com/pt-br/">ABRIR WEBTOON EM PORTUGUÊS</a></p>
-  </div>
-
-  <h2 id="livros">✧ Biblioteca de livros</h2>
-
-  <div class="cartao">
-    <h3>Project Gutenberg — livros em português</h3>
-    <p class="estado">Gratuito • Leitura em página HTML</p>
-    <p>Biblioteca de livros de domínio público. A página em HTML permite ler direto no navegador, sem instalar aplicativo. O acervo em português inclui clássicos brasileiros e portugueses, com grafia antiga em várias obras.</p>
-    <p><strong>Livro para teste:</strong> Os Lusíadas, de Luís de Camões.</p>
-    <p><a href="https://www.gutenberg.org/cache/epub/3333/pg3333-images.html">LER OS LUSÍADAS NO NAVEGADOR</a></p>
-    <p><a href="https://www.gutenberg.org/browse/languages/pt">VER LIVROS EM PORTUGUÊS</a></p>
-  </div>
-
-  <div class="cartao">
-    <h3>Biblioteca A Casa Amarela</h3>
-    <p class="estado">Acervo de domínio público • Sem cadastro • Sem anúncios</p>
-    <p>Biblioteca online com mais de 1.800 obras organizadas por gêneros. Entre os exemplos divulgados estão Dom Casmurro, Memórias Póstumas de Brás Cubas, Iracema, O Cortiço e O Navio Negreiro.</p>
-    <p class="aviso">Os livros abrem em PDF. É uma fonte interessante para testar, mas o leitor de PDF do navegador do CAT pode não funcionar.</p>
-    <p><a href="https://www.institutosaopaio.org/acervo.html">ABRIR ACERVO A CASA AMARELA</a></p>
-  </div>
-
-  <div class="cartao">
-    <h3>BBM Digital — Biblioteca Brasiliana da USP</h3>
-    <p class="estado">Acervo digital gratuito • Consulta no próprio site</p>
-    <p>Livros e documentos sobre literatura brasileira, história do Brasil, poesia, romance e outros temas. Há obras de Machado de Assis, José de Alencar, Mário de Andrade e Oswald de Andrade.</p>
-    <p class="aviso">Atenção ao CAT: alguns arquivos digitalizados são PDFs muito grandes. Priorize esta fonte em um celular moderno.</p>
-    <p><a href="https://digital.bbm.usp.br/handle/bbm/1">ABRIR BBM DIGITAL</a></p>
-  </div>
-
-  <div class="cartao">
-    <h3>MEC Livros</h3>
-    <p class="estado">Gratuito • Conta Gov.br necessária</p>
-    <p>Biblioteca digital do Ministério da Educação, com acervo de obras de domínio público. O acesso ao catálogo e ao empréstimo exige login Gov.br.</p>
-    <p class="aviso">Pode ser difícil usar em navegador antigo por causa do login e dos recursos modernos. Vale testar em outro celular primeiro.</p>
-    <p><a href="https://meclivros.mec.gov.br/">ABRIR MEC LIVROS</a></p>
-  </div>
-
-  <div class="cartao">
-    <h3>Biblioteca Digital de Literaturas de Língua Portuguesa — UFSC</h3>
-    <p>Catálogo de literatura brasileira e portuguesa. Permite consultar dados sobre autores e obras; apenas parte do acervo possui obras digitalizadas para leitura.</p>
-    <p><a href="https://www.literaturabrasileira.ufsc.br/?locale=pt_BR">ABRIR BIBLIOTECA DIGITAL DA UFSC</a></p>
-  </div>
-
-  <div class="cartao">
-    <h3>Portal Domínio Público — MEC</h3>
-    <p>Acervo de obras literárias, artísticas e científicas em domínio público ou com divulgação autorizada. A interface é antiga e alguns links podem variar.</p>
-    <p><a href="https://portal.mec.gov.br/dominio-publico">ABRIR INFORMAÇÕES DO DOMÍNIO PÚBLICO</a></p>
-  </div>
-
-  <h2 id="generos">✧ Gêneros para explorar</h2>
-  <div class="cartao">
-    <p><strong>Mangás e quadrinhos:</strong> ação, aventura, fantasia, magia, romance, drama, comédia, mistério, suspense, terror, esportes e vida cotidiana.</p>
-    <div class="linha"></div>
-    <p><strong>Livros:</strong> fantasia, romance, ficção científica, aventura, terror, suspense, poesia, literatura brasileira, história e clássicos.</p>
-    <p class="aviso">Os gêneros são referências para explorar os catálogos externos. Este protótipo não usa filtros automáticos.</p>
-  </div>
-
-  <h2 id="fontes">✧ Sobre as fontes</h2>
-  <div class="cartao">
-    <p>Os links levam aos sites responsáveis pelo conteúdo. A Biblioteca das Runas não copia capítulos nem livros protegidos e não incorpora leitores externos dentro desta página.</p>
-    <p>O idioma, a gratuidade e a disponibilidade podem mudar conforme a obra e a plataforma.</p>
-    <p>O site não cria conta, não usa favoritos, não guarda histórico de leitura e não salva progresso.</p>
-  </div>
-
-  <div class="rodape">
-    Biblioteca das Runas — projeto independente de catálogo.<br>
-    Versão de teste leve, sem JavaScript e sem imagens externas obrigatórias.
-  </div>
-
+<header>
+<h1>✦ Biblioteca das Runas ✦</h1>
+<p>Um acervo próprio para ler quadrinhos e livros aqui dentro.</p>
+</header>
+<nav>
+<a href="#quadrinhos">Quadrinhos</a>
+<a href="#mangas">Mangás</a>
+<a href="#manhwas">Manhwas</a>
+<a href="#livros">Livros</a>
+</nav>
+<main>
+<div class="intro">
+<strong>Bem-vindo ao acervo.</strong><br>
+Os títulos cadastrados abrem em páginas deste mesmo site. Esta primeira versão contém uma leitura original de demonstração em texto HTML.
 </div>
+
+<section id="quadrinhos">
+<h2>Quadrinhos</h2>
+<div class="card">
+<h3>A Torre das Runas</h3>
+<p>História original de demonstração aguardando arquivo de leitura em JPEG.</p>
+<span class="tag">Fantasia</span><span class="tag">Aventura</span><span class="tag">Ainda não disponível</span>
+<p class="small">Envie uma imagem JPEG em <strong>imagens/quadrinhos/torre-das-runas/pagina-001.jpg</strong>. O título só terá link de leitura depois que o arquivo local existir.</p>
+</div>
+</section>
+
+<section id="mangas">
+<h2>Mangás</h2>
+<div class="card">
+<h3>Acervo em preparação</h3>
+<p>Não há mangás cadastrados nesta versão. Capítulos protegidos ou cópias sem autorização não serão incluídos.</p>
+</div>
+</section>
+
+<section id="manhwas">
+<h2>Manhwas</h2>
+<div class="card">
+<h3>Acervo em preparação</h3>
+<p>Não há manhwas cadastrados nesta versão. Só serão incluídas obras próprias, licenciadas ou comprovadamente em domínio público.</p>
+</div>
+</section>
+
+<section id="livros">
+<h2>Livros</h2>
+<a class="card" href="leitura/livros/o-mapa-da-biblioteca.html">
+<h3>O Mapa da Biblioteca</h3>
+<p>Conto original de fantasia escrito para testar a leitura em texto HTML leve.</p>
+<span class="tag">Fantasia</span><span class="tag">Mistério</span><span class="tag">Demonstração</span>
+<p class="small">Leitura dentro deste site · Texto HTML leve</p>
+</a>
+</section>
+
+<div class="note">
+<strong>Sobre esta versão:</strong> não há JavaScript, login, favoritos, histórico de leitura, cookies próprios, fontes externas ou imagens carregadas de outros sites. A obra demonstrativa é original e não representa um conteúdo comercial ou protegido.
+</div>
+</main>
+<footer>Biblioteca das Runas · Protótipo interno · Conteúdo original</footer>
 </body>
 </html>
