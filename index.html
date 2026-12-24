@@ -3,89 +3,52 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Biblioteca das Runas: acervo próprio de quadrinhos e livros para leitura dentro deste site.">
+<meta name="description" content="Biblioteca das Runas - biblioteca digital de livros, mangás e manhwas originais.">
 <title>Biblioteca das Runas</title>
-<style>
-*{box-sizing:border-box}
-html{background:#080d1d}
-body{margin:0;background:#080d1d;color:#eeeaf7;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.45}
-header{padding:22px 14px 18px;text-align:center;background:#101832;border-bottom:1px solid #725b9b}
-header h1{margin:0;color:#f2d69a;font-size:25px;line-height:1.2}
-header p{margin:8px 0 0;color:#c5bddb;font-size:14px}
-nav{padding:10px 8px;text-align:center;background:#141d39;border-bottom:1px solid #40345f}
-nav a{display:inline-block;margin:3px;padding:7px 10px;color:#f4dca8;text-decoration:none;border:1px solid #61517d}
-main{width:94%;max-width:680px;margin:15px auto 30px}
-.intro{padding:14px;border:1px solid #574772;background:#111a32;margin-bottom:16px}
-.intro strong{color:#f2d69a}
-h2{font-size:20px;color:#e6cb95;margin:22px 0 10px;border-bottom:1px solid #51436c;padding-bottom:7px}
-.card{display:block;margin:10px 0;padding:13px;border:1px solid #53456f;background:#10182c;color:#eeeaf7;text-decoration:none}
-a.card:focus,a.card:hover{border-color:#e6c783;background:#17213b}
-.card h3{font-size:18px;margin:0 0 6px;color:#f0d59e}
-.card p{margin:5px 0;color:#d1cadd;font-size:14px}
-.tag{display:inline-block;margin:5px 4px 0 0;padding:2px 7px;border:1px solid #6b5b88;color:#ded3ee;font-size:12px}
-.small{font-size:12px;color:#bcb4cb}
-.note{margin-top:18px;padding:12px;border-left:3px solid #d6b36d;background:#11172a;color:#d2cadd;font-size:13px}
-footer{text-align:center;padding:16px;color:#aaa1ba;font-size:12px;border-top:1px solid #40345f}
-a{color:#f0d59e}
-</style>
+<link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
 <header>
-<h1>✦ Biblioteca das Runas ✦</h1>
-<p>Um acervo próprio para ler quadrinhos e livros aqui dentro.</p>
+<h1>Biblioteca das Runas</h1>
+<p>Livros, mangás e manhwas em uma biblioteca digital própria.</p>
 </header>
 <nav>
-<a href="#quadrinhos">Quadrinhos</a>
-<a href="#mangas">Mangás</a>
-<a href="#manhwas">Manhwas</a>
-<a href="#livros">Livros</a>
+<a href="index.html">Início</a>
+<a href="generos.html">Gêneros</a>
+<a href="catalogo.html">Catálogo</a>
+<a href="sobre.html">Sobre</a>
 </nav>
 <main>
 <div class="intro">
-<strong>Bem-vindo ao acervo.</strong><br>
-Os títulos cadastrados abrem em páginas deste mesmo site. Esta primeira versão contém uma leitura original de demonstração em texto HTML.
+<strong>Bem-vindo à Biblioteca das Runas.</strong><br>
+Esta primeira entrega estabelece a estrutura do acervo. Obras completas só serão divulgadas após produção e revisão.
 </div>
-
-<section id="quadrinhos">
-<h2>Quadrinhos</h2>
-<div class="card">
-<h3>A Torre das Runas</h3>
-<p>História original de demonstração aguardando arquivo de leitura em JPEG.</p>
-<span class="tag">Fantasia</span><span class="tag">Aventura</span><span class="tag">Ainda não disponível</span>
-<p class="small">Envie uma imagem JPEG em <strong>imagens/quadrinhos/torre-das-runas/pagina-001.jpg</strong>. O título só terá link de leitura depois que o arquivo local existir.</p>
-</div>
-</section>
-
-<section id="mangas">
-<h2>Mangás</h2>
-<div class="card">
-<h3>Acervo em preparação</h3>
-<p>Não há mangás cadastrados nesta versão. Capítulos protegidos ou cópias sem autorização não serão incluídos.</p>
-</div>
-</section>
-
-<section id="manhwas">
-<h2>Manhwas</h2>
-<div class="card">
-<h3>Acervo em preparação</h3>
-<p>Não há manhwas cadastrados nesta versão. Só serão incluídas obras próprias, licenciadas ou comprovadamente em domínio público.</p>
-</div>
-</section>
-
-<section id="livros">
-<h2>Livros</h2>
-<a class="card" href="leitura/livros/o-mapa-da-biblioteca.html">
-<h3>O Mapa da Biblioteca</h3>
-<p>Conto original de fantasia escrito para testar a leitura em texto HTML leve.</p>
-<span class="tag">Fantasia</span><span class="tag">Mistério</span><span class="tag">Demonstração</span>
-<p class="small">Leitura dentro deste site · Texto HTML leve</p>
+<h2>Destaques de demonstração</h2>
+<div class="cards">
+<a class="card" href="livros/livro-0001/index.html">
+<h3>O Último Arquivo das Runas</h3>
+<p>Exemplo de estrutura de livro no projeto. A obra literária ainda não foi escrita ou publicada.</p>
+<span class="tag">Livro</span><span class="tag">Fantasia épica</span><span class="tag">Planejada</span>
 </a>
-</section>
-
-<div class="note">
-<strong>Sobre esta versão:</strong> não há JavaScript, login, favoritos, histórico de leitura, cookies próprios, fontes externas ou imagens carregadas de outros sites. A obra demonstrativa é original e não representa um conteúdo comercial ou protegido.
+<a class="card" href="mangas/manga-0001/index.html">
+<h3>Exemplo de Mangá</h3>
+<p>Modelo técnico para futuros capítulos ilustrados. Não contém páginas disponíveis.</p>
+<span class="tag">Mangá</span><span class="tag">Demonstração técnica</span>
+</a>
+<a class="card" href="manhwas/manhwa-0001/index.html">
+<h3>Exemplo de Manhwa</h3>
+<p>Modelo técnico para leitura vertical futura. Não contém páginas disponíveis.</p>
+<span class="tag">Manhwa</span><span class="tag">Demonstração técnica</span>
+</a>
 </div>
+<h2>Explorar</h2>
+<div class="cards">
+<a class="card" href="generos.html"><h3>20 gêneros principais</h3><p>Organização do acervo por gênero e metas editoriais.</p></a>
+<a class="card" href="catalogo.html"><h3>Catálogo</h3><p>Obras cadastradas e situação real de publicação.</p></a>
+<a class="card" href="teste-cat.html"><h3>Teste CAT B40</h3><p>Página de verificações para o aparelho e navegador utilizados.</p></a>
+</div>
+<div class="aviso">Conteúdo desta entrega: nenhuma obra longa ou capítulo de mangá foi produzido artificialmente. Todos os exemplos são claramente identificados como demonstração.</div>
 </main>
-<footer>Biblioteca das Runas · Protótipo interno · Conteúdo original</footer>
+<footer>Biblioteca das Runas · GitHub Pages · Interface sem JavaScript obrigatório</footer>
 </body>
 </html>

@@ -19,6 +19,8 @@ jobs:
     steps:
       - name: Baixar arquivos do repositório
         uses: actions/checkout@v4
+      - name: Validar estrutura estática
+        run: python3 scripts/validar.py
       - name: Preparar GitHub Pages
         uses: actions/configure-pages@v5
       - name: Preparar arquivos do site

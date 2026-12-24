@@ -1,0 +1,11 @@
+[
+{
+"id":"LIV-000001","titulo":"O Último Arquivo das Runas","formato":"livro","genero_principal":"fantasia-epica","generos_secundarios":["misterio-investigacao","aventura","acao"],"situacao":"Planejada","demonstracao":true,"capitulos_planejados":100,"capitulos_publicados":0,"completa":false,"capa":"","indice":"livros/livro-0001/index.html"
+},
+{
+"id":"MAN-000001","titulo":"Exemplo de Mangá","formato":"manga","genero_principal":"fantasia-epica","generos_secundarios":["aventura"],"situacao":"Planejada","demonstracao":true,"capitulos_planejados":100,"capitulos_publicados":0,"completa":false,"capa":"","indice":"mangas/manga-0001/index.html"
+},
+{
+"id":"MHW-000001","titulo":"Exemplo de Manhwa","formato":"manhwa","genero_principal":"fantasia-urbana","generos_secundarios":["misterio-investigacao"],"situacao":"Planejada","demonstracao":true,"capitulos_planejados":100,"capitulos_publicados":0,"completa":false,"capa":"","indice":"manhwas/manhwa-0001/index.html"
+}
+]
